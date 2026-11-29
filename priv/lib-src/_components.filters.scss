@@ -6,11 +6,12 @@
         font-size: 0.825em;
     }
 
-    @include breakpoint($mediumBreakpoint) {
+    @include breakpoint($largeBreakpoint) {
         display: flex;
         justify-content: space-between;
         align-items: center;
         width: 100%;
+        gap: 2rem;
     }
 }
 
@@ -35,7 +36,7 @@
         grid-row: 1;
     }
 
-    @include breakpoint($mediumBreakpoint) {
+    @include breakpoint($largeBreakpoint) {
         width: fit-content;
         display: flex;
         margin: 0 0 0 auto;
@@ -46,6 +47,11 @@
             top: 10px;
         }
     }
+}
+
+.c-filters__text {
+    grid-column: span 2;
+    min-width: 15ch;
 }
 
 .c-filters__date {
@@ -75,7 +81,7 @@
         }
     }
 
-    @include breakpoint($mediumBreakpoint) {
+    @include breakpoint($largeBreakpoint) {
         display: block;
     }
 }
@@ -109,7 +115,7 @@
         pointer-events: none;
     }
 
-    @include breakpoint($mediumBreakpoint) {
+    @include breakpoint($largeBreakpoint) {
         width: fit-content;
     }
 }

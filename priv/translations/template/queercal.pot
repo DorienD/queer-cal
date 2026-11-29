@@ -17,6 +17,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: queercal/priv/templates/_admin_dashboard_special_pages.tpl:24
 msgid ""
@@ -24,16 +25,51 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:84
+#: queercal/priv/templates/add-event/_texts.tpl:20
+msgid ""
+"A few sentences about what people can expect. You can copy this from the "
+"website of the event."
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:88
 msgid ""
 "A link will be added around the title of the event. The website link will "
 "have priority over Facebook or Instagram."
 msgstr ""
 ""
 
-#: queercal/priv/templates/base.tpl:101
+#: queercal/priv/templates/page.name.page_support.tpl:10
+msgid ""
+"A one-time contribution. Every euro helps keep the calendar running"
+msgstr ""
+""
+
+#: queercal/priv/templates/base.tpl:98
 msgid ""
 "Add Event"
+msgstr ""
+""
+
+#: queercal/priv/templates/add_event.tpl:26
+msgid ""
+"Add a new event"
+msgstr ""
+""
+
+#: queercal/priv/templates/add_event.tpl:8
+#: queercal/priv/templates/add_event.tpl:19
+#: queercal/priv/templates/add_event.tpl:24
+#: queercal/priv/templates/add-event/_account.tpl:3
+#: queercal/priv/templates/add-event/_form.tpl:13
+msgid ""
+"Add an event"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_done.tpl:21
+msgid ""
+"Add another event"
 msgstr ""
 ""
 
@@ -43,28 +79,22 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_share-event.tpl:8
-#: queercal/priv/templates/event/_share-event.tpl:8
+#: queercal/priv/templates/event/_save-event.tpl:8
+#: queercal/priv/templates/event/_save-event.tpl:8
 msgid ""
 "Add to Google calendar"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_share-event.tpl:9
-#: queercal/priv/templates/event/_share-event.tpl:9
+#: queercal/priv/templates/event/_save-event.tpl:9
+#: queercal/priv/templates/event/_save-event.tpl:9
 msgid ""
 "Add to Microsoft agenda"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_share-event.tpl:3
-msgid ""
-"Add to calendar"
-msgstr ""
-""
-
-#: queercal/priv/templates/event/_share-event.tpl:11
-#: queercal/priv/templates/event/_share-event.tpl:11
+#: queercal/priv/templates/event/_save-event.tpl:11
+#: queercal/priv/templates/event/_save-event.tpl:11
 msgid ""
 "Add to iCalendar"
 msgstr ""
@@ -76,22 +106,34 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/base.tpl:108
+#: queercal/priv/templates/base.tpl:105
 msgid ""
 "Admin"
 msgstr ""
 ""
 
-#: queercal/priv/templates/base.tpl:106
+#: queercal/priv/templates/base.tpl:103
 msgid ""
 "Admin edit"
 msgstr ""
 ""
 
+#: queercal/priv/templates/page.name.hidden_agenda_export.tpl:45
+msgid ""
+"All day"
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:28
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:13
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:15
 msgid ""
 "All day event"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:49
+msgid ""
+"All day, no times"
 msgstr ""
 ""
 
@@ -114,25 +156,55 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/add-event/_form.tpl:143
+msgid ""
+"All links are optional. Copy the address from your browser."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:38
+msgid ""
+"Also add it in Dutch"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:38
+msgid ""
+"Also add it in English"
+msgstr ""
+""
+
 #: queercal/priv/templates/footer/footer.tpl:3
 msgid ""
 "Appearance:"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_filters.tpl:48
+#: queercal/priv/templates/event/_filters.tpl:54
 msgid ""
 "Apply filter"
 msgstr ""
 ""
 
-#: queercal/priv/templates/footer/footer.tpl:10
+#: queercal/priv/templates/add-event/_form.tpl:78
+msgid ""
+"At a place"
+msgstr ""
+""
+
+#: queercal/priv/templates/footer/footer.tpl:12
 msgid ""
 "Back to top"
 msgstr ""
 ""
 
-#: queercal/priv/templates/cards/_empty-calendar.tpl:5
+#: queercal/priv/templates/page.name.page_support.tpl:20
+msgid ""
+"Become a recurring supporter and help the calendar grow every month"
+msgstr ""
+""
+
+#: queercal/priv/templates/cards/_empty-calendar.tpl:16
 msgid ""
 "But sadly there are no events 🥺, know something? Mail it to:"
 msgstr ""
@@ -160,8 +232,44 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:116
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:71
+#: queercal/priv/templates/add-event/_form.tpl:177
+msgid ""
+"Choose 1 to 5 keywords. People use these to filter the calendar."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:213
+msgid ""
+"Choose a place from the list, add a new place, or choose “Online”."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_pick.tpl:14
+msgid ""
+"Choose another"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:215
+msgid ""
+"Choose at least 1 and at most 5 keywords."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:284
+msgid ""
+"Choose at least one keyword."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:282
+msgid ""
+"Choose at most 5 keywords."
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_edit_content_address.event.tpl:102
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:76
 msgid ""
 "City"
 msgstr ""
@@ -185,6 +293,12 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/add-event/_done.tpl:19
+msgid ""
+"Continue with this draft"
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_overview_list.event.tpl:32
 #: queercal/priv/templates/_admin_overview_list.event.tpl:111
 msgid ""
@@ -192,7 +306,7 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_filters.tpl:22
+#: queercal/priv/templates/event/_filters.tpl:28
 msgid ""
 "Date"
 msgstr ""
@@ -217,34 +331,59 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/event-keywords.tpl:20
+#: queercal/priv/templates/event/event-keywords.tpl:24
 msgid ""
 "Description"
 msgstr ""
 ""
 
-#: queercal/priv/templates/page.event.tpl:40
+#: queercal/priv/templates/page.event.tpl:47
 msgid ""
 "Description only provided in Dutch"
 msgstr ""
 ""
 
-#: queercal/priv/templates/page.event.tpl:34
+#: queercal/priv/templates/page.event.tpl:41
 msgid ""
 "Description only provided in English"
 msgstr ""
 ""
 
-#: queercal/priv/templates/page.event.tpl:13
+#: queercal/priv/templates/event/_event_status.tpl:17
+msgid ""
+"Draft"
+msgstr ""
+""
+
+#: queercal/priv/templates/page.event.tpl:20
 #: queercal/priv/templates/cards/card.event.tpl:6
 msgid ""
 "Edit"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:34
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:37
 msgid ""
 "End date"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:61
+msgid ""
+"Ends"
+msgstr ""
+""
+
+#: queercal/priv/templates/edit/_validate_url.tpl:9
+msgid ""
+"Enter a full web address starting with https://, for example "
+"https://www.example.com"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:214
+msgid ""
+"Enter a full web address, for example https://www.example.com"
 msgstr ""
 ""
 
@@ -254,15 +393,9 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:82
+#: queercal/priv/templates/add-event/_form.tpl:15
 msgid ""
-"Facebook"
-msgstr ""
-""
-
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:97
-msgid ""
-"Facebook link"
+"Fill in what you know. Fields with * are needed."
 msgstr ""
 ""
 
@@ -272,15 +405,63 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/event-keywords.tpl:25
+#: queercal/priv/templates/event/event-keywords.tpl:30
 msgid ""
 "Filter on"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_filters.tpl:34
+#: queercal/priv/templates/event/_filters.tpl:40
 msgid ""
 "Filter on a keyword"
+msgstr ""
+""
+
+#: queercal/priv/templates/cards/card.support.tpl:11
+msgid ""
+"Find out more about what you are supporting"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_event_status.tpl:18
+msgid ""
+"Finish and send for review"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:13
+msgid ""
+"Finish your event"
+msgstr ""
+""
+
+#: queercal/priv/templates/footer/footer.tpl:8
+msgid ""
+"Footer"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:92
+msgid ""
+"For example: Club Church or De Trut"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_texts.tpl:10
+msgid ""
+"For example: Queer Book Club or Hoerenbal"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:125
+msgid ""
+"For example: a collective, club night or venue"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:105
+msgid ""
+"For now we only list events in Amsterdam."
 msgstr ""
 ""
 
@@ -290,19 +471,25 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:88
+#: queercal/priv/templates/add-event/_done.tpl:17
 msgid ""
-"Instagram"
+"Go to my profile"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:103
+#: queercal/priv/templates/add-event/_account.tpl:13
 msgid ""
-"Instagram link"
+"I already have an account: log in"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_filters.tpl:28
+#: queercal/priv/templates/add-event/_account.tpl:10
+msgid ""
+"I'm new: create an account"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_filters.tpl:34
 msgid ""
 "Keyword"
 msgstr ""
@@ -333,13 +520,14 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/home.tpl:84
+#: queercal/priv/templates/home.tpl:85
 msgid ""
 "Last updated on"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:81
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:85
+#: queercal/priv/templates/add-event/_form.tpl:140
 msgid ""
 "Links"
 msgstr ""
@@ -354,9 +542,15 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:52
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:56
 msgid ""
 "Location"
+msgstr ""
+""
+
+#: queercal/priv/templates/nav/nav.tpl:1
+msgid ""
+"Main"
 msgstr ""
 ""
 
@@ -368,6 +562,7 @@ msgstr ""
 ""
 
 #: queercal/priv/templates/_admin_frontend_edit.event.tpl:132
+#: queercal/priv/templates/add-event/_form.tpl:193
 msgid ""
 "Missing a keyword? Please send them to"
 msgstr ""
@@ -387,20 +582,44 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_share-event.tpl:8
-#: queercal/priv/templates/event/_share-event.tpl:9
+#: queercal/priv/templates/cards/card.support.tpl:6
+msgid ""
+"Monthly support"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_save-event.tpl:8
+#: queercal/priv/templates/event/_save-event.tpl:9
 msgid ""
 "More info"
 msgstr ""
 ""
 
-#: queercal/priv/templates/home.tpl:51
+#: queercal/priv/templates/add-event/_texts.tpl:8
+msgid ""
+"Name of the event"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:131
+msgid ""
+"Name of the organiser"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:98
+msgid ""
+"Name of the place"
+msgstr ""
+""
+
+#: queercal/priv/templates/home.tpl:52
 msgid ""
 "Next"
 msgstr ""
 ""
 
-#: queercal/priv/templates/home.tpl:49
+#: queercal/priv/templates/home.tpl:50
 msgid ""
 "Next month"
 msgstr ""
@@ -418,15 +637,60 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:100
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:56
+#: queercal/priv/templates/add-event/_form.tpl:126
+msgid ""
+"Not in the list? Add the organiser"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:93
+msgid ""
+"Not in the list? Add the place"
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_edit_content_address.event.tpl:86
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:60
 msgid ""
 "Not required"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:100
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:56
+#: queercal/priv/templates/add-event/_search_results.tpl:23
+msgid ""
+"Nothing found for “{text}”."
+msgstr ""
+""
+
+#: queercal/priv/templates/cards/card.support.tpl:3
+msgid ""
+"One time support"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:82
+msgid ""
+"Online"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:164
+msgid ""
+"Only fill this in if people need to register or reserve a spot, for "
+"example for a free workshop. Leave it empty otherwise. Your event will "
+"show this button:"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_done.tpl:8
+msgid ""
+"Only you can see it. You can finish it and send it for review from your "
+"profile."
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_edit_content_address.event.tpl:86
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:60
 msgid ""
 "Organisation name"
 msgstr ""
@@ -438,21 +702,64 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:121
+#: queercal/src/support/queercal_add_event.erl:222
+msgid ""
+"Please choose a location, add a new one, or choose “Online”."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:212
+#: queercal/src/support/queercal_add_event.erl:145
+msgid ""
+"Please fill in the name in the same language as the description."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:176
+msgid ""
+"Please fill in when your event ends."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:174
+msgid ""
+"Please fill in when your event starts."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:210
+msgid ""
+"Please fill in:"
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:143
+msgid ""
+"Please give your event a name."
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_edit_content_address.event.tpl:107
 msgid ""
 "Postcode"
 msgstr ""
 ""
 
-#: queercal/priv/templates/home.tpl:46
+#: queercal/priv/templates/home.tpl:47
 msgid ""
 "Previous"
 msgstr ""
 ""
 
-#: queercal/priv/templates/home.tpl:44
+#: queercal/priv/templates/home.tpl:45
 msgid ""
 "Previous month"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:110
+msgid ""
+"Put the link to join below, as the website or sign up link."
 msgstr ""
 ""
 
@@ -462,9 +769,28 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_filters.tpl:32
+#: queercal/priv/templates/event/_filters.tpl:38
 msgid ""
 "Remove filter"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:34
+msgid ""
+"Remove the Dutch version"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:34
+msgid ""
+"Remove the English version"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:106
+#: queercal/priv/templates/add-event/_form.tpl:134
+msgid ""
+"Remove, search the list instead"
 msgstr ""
 ""
 
@@ -474,8 +800,15 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/cards/_empty-calendar.tpl:20
+msgid ""
+"Sadly there are no events 🥺, know something? Mail it to:"
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_frontend_edit.event.tpl:67
 #: queercal/priv/templates/page_admin_frontend_edit.tpl:14
+#: queercal/priv/templates/event/_save-event.tpl:3
 msgid ""
 "Save"
 msgstr ""
@@ -499,9 +832,27 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/add-event/_form.tpl:204
+msgid ""
+"Save as draft"
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_frontend_edit.event.tpl:67
 msgid ""
 "Save this page."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:124
+msgid ""
+"Search for the organiser"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:91
+msgid ""
+"Search for the place"
 msgstr ""
 ""
 
@@ -512,33 +863,53 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/event/_filters.tpl:24
+msgid ""
+"Search..."
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_overview_list.event.tpl:86
 msgid ""
 "Selected"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_share-event.tpl:18
+#: queercal/priv/templates/add-event/_form.tpl:203
 msgid ""
-"Share this event"
+"Send for review"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_share-event.tpl:5
+msgid ""
+"Share"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_texts.tpl:18
+msgid ""
+"Short description"
 msgstr ""
 ""
 
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:21
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:43
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:47
 msgid ""
 "Showing dates in"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/event-keywords.tpl:41
+#: queercal/priv/templates/add-event/_form.tpl:165
+#: queercal/priv/templates/event/event-keywords.tpl:51
 msgid ""
 "Sign up"
 msgstr ""
 ""
 
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:68
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:119
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:116
+#: queercal/priv/templates/add-event/_form.tpl:163
 msgid ""
 "Sign up link"
 msgstr ""
@@ -558,27 +929,40 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:28
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:30
 msgid ""
 "Start date"
 msgstr ""
 ""
 
-#: queercal/priv/templates/cards/_empty-calendar.tpl:5
+#: queercal/priv/templates/cards/_empty-calendar.tpl:16
+#: queercal/priv/templates/cards/_empty-calendar.tpl:20
 msgid ""
 "Start with a fresh overview of all the events"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:67
+#: queercal/priv/templates/add-event/_form.tpl:55
+msgid ""
+"Starts"
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:71
 msgid ""
 "Street"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:110
+#: queercal/priv/templates/_admin_edit_content_address.event.tpl:96
 msgid ""
 "Street Line 1"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:102
+msgid ""
+"Street and number"
 msgstr ""
 ""
 
@@ -589,15 +973,71 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/cards/card.support.tpl:3
+#: queercal/priv/templates/page.name.page_support.tpl:22
 msgid ""
-"Support Queer Calendar"
+"Support monthly"
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:8
+#: queercal/priv/templates/page.name.page_support.tpl:12
+msgid ""
+"Support once"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_filters.tpl:22
+msgid ""
+"Text"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_done.tpl:4
+msgid ""
+"Thank you! Your event has been sent."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:149
+msgid ""
+"The description is too long."
+msgstr ""
+""
+
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:9
 msgid ""
 "The end date must be in the future relative to the start date."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:211
+#: queercal/src/support/queercal_add_event.erl:180
+#: queercal/src/support/queercal_add_event.erl:190
+msgid ""
+"The end must be after the start."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:247
+msgid ""
+"The name of the organiser is too long."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:147
+msgid ""
+"The name of your event is too long."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:147
+msgid ""
+"The name of your event will link to this page."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:224
+msgid ""
+"The name or street of the location is too long."
 msgstr ""
 ""
 
@@ -607,33 +1047,85 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/add-event/_form.tpl:155
+msgid ""
+"The page where people can buy tickets. Your event will show this button:"
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:258
+msgid ""
+"The sign up link is not a web address."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:178
+#: queercal/src/support/queercal_add_event.erl:188
+msgid ""
+"The start is in the past. Please choose a date from today on."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:257
+msgid ""
+"The ticket link is not a web address."
+msgstr ""
+""
+
+#: queercal/src/support/queercal_add_event.erl:256
+msgid ""
+"The website link is not a web address."
+msgstr ""
+""
+
 #: queercal/priv/templates/page_admin_frontend_edit.tpl:98
 msgid ""
 "There are unsaved changes. Are you sure you want to leave without saving?"
 msgstr ""
 ""
 
+#: queercal/priv/templates/add_event.tpl:25
+msgid ""
+"This event can't be changed here. It may already be waiting for review or "
+"be published."
+msgstr ""
+""
+
+#: queercal/priv/templates/page.event.tpl:11
+msgid ""
+"This event has passed"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_done.tpl:11
+msgid ""
+"This is how it will look in the calendar"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:118
+msgid ""
+"This is optional."
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:68
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:119
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:116
 msgid ""
 "This will add a sign up button."
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:111
-msgid ""
-"This will add a ticket button."
-msgstr ""
-""
-
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:74
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:111
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:102
+#: queercal/priv/templates/add-event/_form.tpl:154
 msgid ""
 "Ticket link"
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/event-keywords.tpl:35
+#: queercal/priv/templates/add-event/_form.tpl:156
+#: queercal/priv/templates/event/event-keywords.tpl:40
 msgid ""
 "Tickets"
 msgstr ""
@@ -655,10 +1147,17 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_edit_content_address.event.tpl:105
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:61
+#: queercal/priv/templates/_admin_edit_content_address.event.tpl:91
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:65
 msgid ""
 "Title of the venue/location"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_account.tpl:6
+msgid ""
+"To add an event you need an account. This keeps the calendar free of "
+"spam. All we need is your email address and a password."
 msgstr ""
 ""
 
@@ -666,6 +1165,12 @@ msgstr ""
 #: queercal/priv/templates/event/event-date.tpl:40
 msgid ""
 "Today"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:216
+msgid ""
+"Type at least 2 letters."
 msgstr ""
 ""
 
@@ -693,11 +1198,87 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/event/_event_status.tpl:5
+msgid ""
+"Waiting for review"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:200
+msgid ""
+"We check every event before it appears in the calendar. Until then only "
+"you can see it. While we check it you can't change it, but you can "
+"withdraw your request on your profile."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_done.tpl:5
+msgid ""
+"We will check your event and put it in the calendar. If we have questions "
+"we will email you."
+msgstr ""
+""
+
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:64
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:89
-#: queercal/priv/templates/page.event.tpl:25
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:93
+#: queercal/priv/templates/page.event.tpl:32
 msgid ""
 "Website"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:146
+msgid ""
+"Website of the event"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:23
+msgid ""
+"What is your event?"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:174
+msgid ""
+"What kind of event is it?"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:44
+msgid ""
+"When is it?"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:72
+msgid ""
+"Where is it?"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:115
+msgid ""
+"Who organises it?"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_event_status.tpl:7
+#: queercal/priv/templates/event/_event_status.tpl:11
+msgid ""
+"Withdraw request"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_event_status.tpl:8
+msgid ""
+"Withdraw the request, so you can change the event again."
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_event_status.tpl:10
+msgid ""
+"Withdraw your request? We won't check the event until you send it again."
 msgstr ""
 ""
 
@@ -713,7 +1294,7 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/cards/_empty-calendar.tpl:4
+#: queercal/priv/templates/cards/_empty-calendar.tpl:9
 msgid ""
 "You filtered on"
 msgstr ""
@@ -725,15 +1306,45 @@ msgid ""
 msgstr ""
 ""
 
+#: queercal/priv/templates/cards/_empty-calendar.tpl:5
+msgid ""
+"You searched for"
+msgstr ""
+""
+
 #: queercal/priv/templates/event/_filters.tpl:16
 msgid ""
 "You've filtered on"
 msgstr ""
 ""
 
-#: queercal/priv/templates/home.tpl:42
+#: queercal/priv/templates/add_event.tpl:20
+msgid ""
+"Your account can't add events yet. Please contact us at"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_account.tpl:17
+msgid ""
+"Your data stays on European servers and is never shared or sold."
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_done.tpl:7
+msgid ""
+"Your draft is saved"
+msgstr ""
+""
+
+#: queercal/priv/templates/home.tpl:43
 msgid ""
 "approximately"
+msgstr ""
+""
+
+#: queercal/priv/templates/page.event.tpl:11
+msgid ""
+"browse upcoming events"
 msgstr ""
 ""
 
@@ -756,9 +1367,21 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/_admin_frontend_edit_address.tpl:62
+#: queercal/priv/templates/_admin_frontend_edit_address.tpl:66
 msgid ""
 "eg. De Trut or Club Church"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_texts.tpl:5
+msgid ""
+"in Dutch"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_texts.tpl:5
+msgid ""
+"in English"
 msgstr ""
 ""
 
@@ -768,7 +1391,26 @@ msgid ""
 msgstr ""
 ""
 
-#: queercal/priv/templates/event/_filters.tpl:51
+#: queercal/priv/templates/page.name.page_support.tpl:17
+msgid ""
+"month"
+msgstr ""
+""
+
+#: queercal/priv/templates/page.name.page_support.tpl:7
+msgid ""
+"one-time"
+msgstr ""
+""
+
+#: queercal/priv/templates/add-event/_form.tpl:102
+#: queercal/priv/templates/add-event/_texts.tpl:18
+msgid ""
+"optional"
+msgstr ""
+""
+
+#: queercal/priv/templates/event/_filters.tpl:57
 msgid ""
 "reset"
 msgstr ""

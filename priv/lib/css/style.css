@@ -1482,12 +1482,13 @@ body .c-calendar:last-of-type .c-calendar__divider__nav.-next {
   display: block;
   font-size: 0.825em;
 }
-@media only screen and (min-width: 800px) {
+@media only screen and (min-width: 1088px) {
   .c-filters {
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
+    gap: 2rem;
   }
 }
 
@@ -1510,7 +1511,7 @@ body .c-calendar:last-of-type .c-calendar__divider__nav.-next {
   width: 100%;
   grid-row: 1;
 }
-@media only screen and (min-width: 800px) {
+@media only screen and (min-width: 1088px) {
   .c-filters__options {
     width: fit-content;
     display: flex;
@@ -1521,6 +1522,11 @@ body .c-calendar:last-of-type .c-calendar__divider__nav.-next {
     position: relative;
     top: 10px;
   }
+}
+
+.c-filters__text {
+  grid-column: span 2;
+  min-width: 15ch;
 }
 
 .c-filters__date {
@@ -1547,7 +1553,7 @@ body .c-calendar:last-of-type .c-calendar__divider__nav.-next {
   cursor: inherit;
   color: inherit;
 }
-@media only screen and (min-width: 800px) {
+@media only screen and (min-width: 1088px) {
   .c-filters__date {
     display: block;
   }
@@ -1580,7 +1586,7 @@ body .c-calendar:last-of-type .c-calendar__divider__nav.-next {
   border-right: 7px solid transparent;
   pointer-events: none;
 }
-@media only screen and (min-width: 800px) {
+@media only screen and (min-width: 1088px) {
   .c-custom-select {
     width: fit-content;
   }

@@ -107,7 +107,7 @@ msgstr "Word een vaste supporter en help de kalender elke maand groeien"
 
 #: queercal/priv/templates/cards/_empty-calendar.tpl:5
 msgid "But sadly there are no events 🥺, know something? Mail it to:"
-msgstr "Geen evenementen 🥺, weet je iets? Mail het naar:"
+msgstr "Helaas zijn er geen evenementen gevonden 🥺, weet je iets? Mail het naar:"
 
 #: queercal/priv/templates/event/event-location.tpl:6
 msgid "By"
@@ -360,6 +360,14 @@ msgstr "Opslaan & bekijken."
 msgid "Save this page."
 msgstr "Sla deze pagina op."
 
+#: queercal/priv/templates/cards/_empty-calendar.tpl:20
+msgid "Sadly there are no events 🥺, know something? Mail it to:"
+msgstr "Helaas zijn er geen evenementen gevonden 🥺, weet je iets? Mail het naar:"
+
+#: queercal/priv/templates/event/_filters.tpl:24
+msgid "Search..."
+msgstr "Zoeken..."
+
 #: queercal/priv/templates/_action_dialog_connect_tab_find_results.tpl:38
 #: queercal/priv/templates/_admin_overview_list.event.tpl:83
 msgid "Search results"
@@ -448,6 +456,10 @@ msgstr "Maandelijks steunen"
 msgid "Find out more about what you are supporting"
 msgstr "Meer weten over wat je steunt?"
 
+#: queercal/priv/templates/event/_filters.tpl:22
+msgid "Text"
+msgstr "Tekst"
+
 #: queercal/priv/templates/_admin_frontend_edit_address.tpl:8
 msgid "The end date must be in the future relative to the start date."
 msgstr "De einddatum moet in de toekomst liggen relatief aan de startdatum."
@@ -531,7 +543,11 @@ msgstr ""
 msgid "You can add multiple keywords if needed."
 msgstr "Je kunt meerdere trefwoorden toevoegen."
 
-#: queercal/priv/templates/cards/_empty-calendar.tpl:4
+#: queercal/priv/templates/cards/_empty-calendar.tpl:5
+msgid "You searched for"
+msgstr "Je hebt gezocht op"
+
+#: queercal/priv/templates/cards/_empty-calendar.tpl:9
 msgid "You filtered on"
 msgstr "Je filtert op"
 

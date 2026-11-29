@@ -18,6 +18,12 @@
             <label for="j-filter-keyword" class="sr-only">{_ Filter _}</label>
         {% endif %}
 
+        <div class="c-filters__text">
+            <label for="j-filter-text">{_ Text _}</label>
+
+            <input type="search" placeholder="{_ Search... _}" value="{{ q.qs }}" name="qs">
+        </div>
+
         <div class="c-filters__date">
             <label for="j-filter-date">{_ Date _}</label>
             
@@ -29,9 +35,9 @@
             <div class="c-custom-select">
                 <select id="j-filter-keyword" name="qhasobject">
                     {% if q.qhasobject %}
-                        <option value=" ">{_ Remove filter _}</option>
+                        <option value="">{_ Remove filter _}</option>
                     {% else %}
-                        <option value=" ">{_ Filter on a keyword _}</option>
+                        <option value="">{_ Filter on a keyword _}</option>
                     {% endif %}
 
                     {% for r in m.search.query::%{
@@ -47,7 +53,7 @@
         
         <button type="submit" id="j-filter-submit" class="c-btn c-btn-filter-submit">{_ Apply filter _}</button>
         
-        {% if q.qhasobject or q.qongoing_date %}
+        {% if q.qhasobject or q.qongoing_date or q.qs %}
             <a href="{% url home %}" class="c-filters__remove c-btn-square">{% include "icons/icon-plus.tpl" color="var(--typographyColor)" %}<span>{_ reset _}</span></a>
         {% endif %}
     </form>
