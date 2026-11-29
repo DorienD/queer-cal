@@ -44,19 +44,19 @@ msgstr "Voeg event toe"
 msgid "Add keywords"
 msgstr "Trefwoorden toevoegen"
 
-#: queercal/priv/templates/event/_share-event.tpl:8
+#: queercal/priv/templates/event/_save-event.tpl:8
 msgid "Add to Google calendar"
 msgstr "Voeg toe aan Google agenda"
 
-#: queercal/priv/templates/event/_share-event.tpl:9
+#: queercal/priv/templates/event/_save-event.tpl:9
 msgid "Add to Microsoft agenda"
 msgstr "Voeg toe aan Microsoft agenda"
 
-#: queercal/priv/templates/event/_share-event.tpl:3
+#: queercal/priv/templates/event/_save-event.tpl:3
 msgid "Add to calendar"
 msgstr "Voeg toe aan agenda"
 
-#: queercal/priv/templates/event/_share-event.tpl:11
+#: queercal/priv/templates/event/_save-event.tpl:11
 msgid "Add to iCalendar"
 msgstr "Voeg toe aan iCalendar"
 
@@ -280,8 +280,8 @@ msgstr ""
 msgid "Modified on"
 msgstr "Bewerkt op"
 
-#: queercal/priv/templates/event/_share-event.tpl:8
-#: queercal/priv/templates/event/_share-event.tpl:9
+#: queercal/priv/templates/event/_save-event.tpl:8
+#: queercal/priv/templates/event/_save-event.tpl:9
 msgid "More info"
 msgstr ""
 
@@ -369,9 +369,9 @@ msgstr ""
 msgid "Selected"
 msgstr ""
 
-#: queercal/priv/templates/event/_share-event.tpl:18
-msgid "Share this event"
-msgstr "Deel dit evenement"
+#: queercal/priv/templates/event/_share-event.tpl:5
+msgid "Share"
+msgstr "Delen"
 
 #: queercal/priv/templates/_admin_edit_content_address.event.tpl:21
 #: queercal/priv/templates/_admin_frontend_edit_address.tpl:43

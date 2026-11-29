@@ -1,4 +1,5 @@
-.c-share-event-toggle {
+.c-btn-share-event,
+.c-save-event-toggle {
     display: inline-flex;
     align-items: center;
     gap: 1rem;
@@ -35,7 +36,7 @@
     }
 }
 
-.c-share-event-toggle:has(+ .c-share-event:popover-open) {
+.c-save-event-toggle:has(+ .c-save-event:popover-open) {
     text-decoration: none;
 
     .icon-bookmark__fill {
@@ -43,11 +44,11 @@
     }
 }
 
-.c-share-event {
+.c-save-event {
     font-size: 0.8em;
 }
 
-.c-share-event__content {
+.c-save-event__content {
     @include striplist;
 
     display: flex;
@@ -76,23 +77,8 @@
 
 @supports not (text-wrap: balance) {
     // A check for older browsers, that won't have access to the popover api
-    .c-share-event,
-    .c-share-event-toggle {
+    .c-save-event,
+    .c-save-event-toggle {
         display: none;
-    }
-}
-
-.c-share-event__divider {
-    width: 100%;
-    text-align: left;
-
-    &:before {
-        content:'';
-        display: block;
-        width: 100%;
-        height: 1px;
-        margin-bottom: 0.2em;
-        border-top: 1px solid var(--darkTheme);
-        opacity: 0.3;
     }
 }

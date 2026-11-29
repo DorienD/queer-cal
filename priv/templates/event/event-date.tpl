@@ -78,6 +78,7 @@
     </time>
 
     {% if not hide_share_event %}
+        {% include "event/_save-event.tpl" %}
         {% include "event/_share-event.tpl" %}
     {% endif %}
 </div>

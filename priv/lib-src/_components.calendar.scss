@@ -169,7 +169,10 @@ body .c-calendar:last-of-type .c-calendar__divider__nav.-next {
     flex-flow: row wrap;
     gap: 0.5em;
     margin: 0 0 1em;
-    text-transform: uppercase;
+
+    time {
+        text-transform: uppercase;
+    }
 
     span:not(.c-calendar-item__date__time) {
         display: inline-flex;
