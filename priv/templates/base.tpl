@@ -65,6 +65,8 @@
 		%}
 	{% endblock %}
 
+	{% lib "css/z.modal.css" %}
+
 	{% block html_head_extra %}{% endblock %}
 </head>
 <body class="{% block body_class %}page-{{ id.name }}{% endblock %} {% for cat in id.is_a %}cat-{{ cat }} {% endfor %} color{{ theme }}" style="--theme: var({{ theme }}) " {% block body_attrs %}{% endblock %} data-cotonic-pathname-search="{% cotonic_pathname_search %}">
