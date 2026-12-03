@@ -2033,14 +2033,12 @@ body.color--flagBrown .c-main-nav {
 .c-save-event-toggle:focus:active {
   text-decoration: none;
 }
-@media only screen and (min-width: 500px) {
-  .c-btn-share-event:before,
-  .c-save-event-toggle:before {
-    content: "";
-    width: 2px;
-    height: 0.7lh;
-    background: var(--darkTheme);
-  }
+.c-btn-share-event:before,
+.c-save-event-toggle:before {
+  content: "";
+  width: 2px;
+  height: 0.7lh;
+  background: var(--darkTheme);
 }
 
 .c-save-event-toggle:has(+ .c-save-event:popover-open) {

@@ -26,13 +26,11 @@
         text-decoration: none;
     }
 
-    @include breakpoint(500px) {
-        &:before {
-            content: '';
-            width: 2px;
-            height: 0.7lh;
-            background: var(--darkTheme);
-        }
+    &:before {
+        content: '';
+        width: 2px;
+        height: 0.7lh;
+        background: var(--darkTheme);
     }
 }
 
