@@ -81,7 +81,7 @@
     } as modified
     %}
     {% for r in modified %}
-        <p class="c-calendar-modified">{_ Last updated on _} <time datetime="{{ r.modified|date:"c" }}">{{ r.modified|date:"d-m-Y, H:i" }}</p>
+        <p class="c-calendar-modified">{_ Last updated on _} <time datetime="{{ r.modified|date:"c" }}">{{ r.modified|date:"d-m-Y, H:i" }}</time></p>
     {% endfor %}
     {% endwith %}
 {% endblock %}
