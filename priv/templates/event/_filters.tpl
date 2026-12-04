@@ -21,7 +21,7 @@
         <div class="c-filters__text">
             <label for="j-filter-text">{_ Text _}</label>
 
-            <input type="search" placeholder="{_ Search... _}" value="{{ q.qs }}" name="qs">
+            <input type="search" id="j-filter-text" placeholder="{_ Search... _}" value="{{ q.qs }}" name="qs">
         </div>
 
         <div class="c-filters__date">
