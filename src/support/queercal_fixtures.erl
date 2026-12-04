@@ -222,7 +222,8 @@ keyword_list() ->
         {<<"Celebration">>, <<"Viering">>},
         {<<"Love">>, <<"Liefde">>},
         {<<"Fems & thems">>, <<"Fems & thems">>},
-        {<<"Feminist">>, <<"Feminisme">>}
+        {<<"Feminist">>, <<"Feminisme">>},
+        {<<"Sex-positive">>, <<"Seks positief">>}
     ].
 
 install_acl_rules(Context) -> 
