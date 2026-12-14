@@ -22,12 +22,13 @@
 
     .c-btns-admin,
     .c-calender-item__edit,
-    .c-share-event-toggle,
     .c-keyword-list > li:has(.c-keyword-list__item.-tickets),
     .c-keyword-list > li:has(.c-keyword-list__item.-signup),
     .c-keyword-list > li:has(.c-keyword-list__item.-desc),
     a[target=_blank]:not(.c-btn):not(.btn):not(.c-btn-share-event):after,
-    .c-calendar-item::after {
+    .c-calendar-item::after,
+    .c-save-event-toggle,
+    .c-btn-share-event {
         display: none;
     }
 
