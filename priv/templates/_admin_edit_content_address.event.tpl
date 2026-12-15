@@ -74,11 +74,12 @@
                 <label class="control-label" for="ticket_url">{_ Ticket link _}</label>
                 <input class="form-control" id="ticket_url" type="text" name="ticket_url" inputmode="url" value="{{ id.ticket_url|default:id.ticket_link }}">
             </div>
-            <!-- old ticket link -->
+            {# old ticket link 
             <div class="form-group">
                 <label class="control-label" for="ticket_link">{_ Ticket link old _}</label>
                 <input class="form-control" id="ticket_link" type="text" name="ticket_link" inputmode="url" value="{{ id.ticket_link }}">
             </div>
+            #}
         </div>
     </div>
 
